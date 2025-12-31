@@ -1,4 +1,5 @@
 import { Mail, Phone, MapPin } from 'lucide-react'; 
+import Link from 'next/link';
 export default function CTA() {
   return (
     <section id="cta" className="relative py-24 bg-slate-50 overflow-hidden">
@@ -21,7 +22,9 @@ export default function CTA() {
             
             <div className="mt-10 flex flex-wrap gap-4">
               <button className="bg-blue-600 text-white px-8 py-4 rounded-lg font-semibold shadow-lg shadow-blue-200 hover:bg-blue-700 hover:-translate-y-1 transition-all duration-200">
+                <Link href="https://wa.me/919270165215?text=Hi, I'm interested in a digital audit for my clinic">
                 Book a Consultation
+                </Link>
               </button>
             </div>
           </div>

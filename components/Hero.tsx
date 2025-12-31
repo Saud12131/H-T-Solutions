@@ -1,4 +1,5 @@
 import { ArrowRight, Laptop, ShieldCheck, Zap } from 'lucide-react';
+import Link from 'next/link';
 
 export default function Hero() {
   return (
@@ -31,7 +32,9 @@ export default function Hero() {
         {/* Action Buttons */}
         <div className="flex flex-col sm:flex-row items-center justify-center gap-4 mb-20">
           <button className="w-full sm:w-auto bg-blue-600 text-white px-10 py-4 rounded-2xl font-bold shadow-xl shadow-blue-200 hover:bg-blue-700 hover:-translate-y-1 transition-all duration-300">
+            <Link href="https://wa.me/919270165215?text=Hi, I'm interested in a digital audit for my clinic">
             Discuss Your Practice
+            </Link>
           </button>
           <button className="w-full sm:w-auto bg-white border border-slate-200 text-slate-700 px-10 py-4 rounded-2xl font-bold hover:bg-slate-50 transition-all duration-300">
             Our Methods

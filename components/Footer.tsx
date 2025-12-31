@@ -1,5 +1,5 @@
 import { Mail, Phone, MapPin, Instagram, Linkedin, Twitter } from 'lucide-react';
-
+import Link from 'next/link';
 export default function Footer() {
   const currentYear = new Date().getFullYear();
 
@@ -69,7 +69,9 @@ export default function Footer() {
               Schedule a 15-min strategy call. No obligation, just value.
             </p>
             <button className="w-full bg-blue-600 text-white py-3 rounded-xl text-sm font-bold hover:bg-blue-700 transition-all">
-              Book Your Audit
+             <Link href="https://wa.me/919270165215?text=Hi, I'm interested in a digital audit for my clinic">
+             Book Your Audit
+             </Link> 
             </button>
           </div>
         </div>
